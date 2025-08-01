@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\bin\Debug\net8.0\TicketPriceCalculator.cs.exe
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\bin\Debug\net8.0\TicketPriceCalculator.cs.deps.json
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\bin\Debug\net8.0\TicketPriceCalculator.cs.runtimeconfig.json
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\bin\Debug\net8.0\TicketPriceCalculator.cs.dll
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\bin\Debug\net8.0\TicketPriceCalculator.cs.pdb
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\obj\Debug\net8.0\TicketPriceCalculator.cs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\obj\Debug\net8.0\TicketPriceCalculator.cs.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\obj\Debug\net8.0\TicketPriceCalculator.cs.AssemblyInfo.cs
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\obj\Debug\net8.0\TicketPriceCalculator.cs.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\obj\Debug\net8.0\TicketPriceCalculator.cs.dll
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\obj\Debug\net8.0\refint\TicketPriceCalculator.cs.dll
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\obj\Debug\net8.0\TicketPriceCalculator.cs.pdb
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\obj\Debug\net8.0\TicketPriceCalculator.cs.genruntimeconfig.cache
+C:\Users\HP\Desktop\C#\TicketPriceCalculator.cs\TicketPriceCalculator.cs\obj\Debug\net8.0\ref\TicketPriceCalculator.cs.dll
